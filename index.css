@@ -1,0 +1,32 @@
+#container {
+  position: relative;
+}
+
+p {
+  display: inline;
+}
+
+#stats {
+  position: fixed;
+  top: 2vw;             /* Moves it down 20px inside the canvas */
+  left: 2vw;            /* Moves it right 20px inside the canvas */
+  z-index: 10;           /* Guarantees it sits above the canvas */
+  background: rgba(255, 255, 255, 0.85); /* Semi-transparent box so you can see it */
+  padding: 1vw;
+  border-radius: 1vw;
+
+  width: 8vw;
+  height: 4vw;
+  font-size: 1vw;
+}
+
+button {
+  height: 2vw;
+  width: 2vw;
+  font-size: 1.5vw;
+  border-radius: 0.5vw;
+  border-width: 0.1vw;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
